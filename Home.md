@@ -2,7 +2,7 @@ Welcome to the Win32VersionHelpers wiki!
 
 ## Helper Functions
 
-The Win32 API contains a set of helper functions to test if the current Windows version is greater than or equal to a specific version. Because these are functions are actually macros, P/Invoking them is not possible. In order to mimic the functionality, the VerifyVersionInfo function is called, which is actually just what the macros themselves do.
+The Win32 API contains a set of helper functions to test if the current Windows version is greater than or equal to a specific version. Because these functions are actually macros, P/Invoking them is not possible. In order to mimic the functionality, the VerifyVersionInfo function is called, which is actually just what the macros themselves do.
 
 For more information on these functions, see the [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/dn424972(v=vs.85).aspx) documentation.
 
